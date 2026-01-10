@@ -1,4 +1,3 @@
-package Arrays;
 
 public class Sum_of_Array_Elements {
     public static int sum(int[] arr, int n) {

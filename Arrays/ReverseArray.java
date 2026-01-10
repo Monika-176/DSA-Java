@@ -1,4 +1,3 @@
-package Arrays;
 
 class ReverseArray {
     public void reverse(int[] arr, int n) {

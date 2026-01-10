@@ -1,4 +1,3 @@
-package Arrays;
 
 class CheckIfArrayIsSorted {
     boolean arraySortedOrNot(int[] arr, int n) {

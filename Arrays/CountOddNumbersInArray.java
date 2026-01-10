@@ -1,4 +1,3 @@
-package Arrays;
 
 class CountOddNumbersInArray {
     public int countOdd(int[] arr, int n) {

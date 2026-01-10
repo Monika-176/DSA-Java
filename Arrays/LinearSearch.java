@@ -1,4 +1,3 @@
-package Arrays;
 
 class LinearSearch {
     public int linearSearch(int[] nums, int target) {

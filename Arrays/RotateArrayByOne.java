@@ -1,4 +1,3 @@
-package Arrays;
 
 class RotateArrayByOne {
     public void rotateArrayByOne(int[] nums) {
