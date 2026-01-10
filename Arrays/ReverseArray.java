@@ -1,6 +1,6 @@
 package Arrays;
 
-class Solution {
+class ReverseArray {
     public void reverse(int[] arr, int n) {
         int p1 = 0, p2 = n - 1;
         while (p1 < p2) {

@@ -1,6 +1,6 @@
 package Arrays;
 
-class Solution {
+class RotateArrayByOne {
     public void rotateArrayByOne(int[] nums) {
         int temp = nums[0];
         for (int i = 1; i < nums.length; i++) {
